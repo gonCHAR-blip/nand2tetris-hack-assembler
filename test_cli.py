@@ -52,7 +52,8 @@ class CommandLineTests(unittest.TestCase):
         result = self.run_cli(str(source_path))
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(
-            len(source_path.with_suffix(".hack").read_text().splitlines()), n            2,
+            len(source_path.with_suffix(".hack").read_text().splitlines()),
+            2,
         )
 
     def test_no_arguments_shows_usage(self):
