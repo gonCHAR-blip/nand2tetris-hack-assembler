@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+/tests/asm/*.hack
+/tests/asm/Pong.asm
+/tests/asm/PongL.asm
+/tests/hack/Pong.hack
+/tests/hack/PongL.hack
+/*.hack
